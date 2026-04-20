@@ -46,14 +46,14 @@ const chapters = [
     {
         id: 'ch1',
         title: '绪论：工程经济基本概念与研究对象',
-        classroom: ['1a.docx','1b.docx','1c.docx'],  // 课堂汇报PPT文件名列表，例如: ['第1章-课堂汇报.pdf']
+        classroom: ['1a.pdf','1b.pdf','1c.pdf'],  // 课堂汇报PPT文件名列表，例如: ['第1章-课堂汇报.pdf']
         homework: ['1.pdf']     // 课后作业PPT文件名列表
     },
     {
         id: 'ch2',
         title: '资金的时间价值',
-        classroom: [],
-        homework: []
+        classroom: ['2a.pdf','2b.pdf','21c.pdf','2d.pdf','2ex.pdf'],
+        homework: ['2.pdf']
     },
     {
         id: 'ch3',
