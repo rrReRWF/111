@@ -46,8 +46,8 @@ const chapters = [
     {
         id: 'ch1',
         title: '绪论：工程经济基本概念与研究对象',
-        classroom: [],  // 课堂汇报PPT文件名列表，例如: ['第1章-课堂汇报.pdf']
-        homework: []     // 课后作业PPT文件名列表
+        classroom: ['1a.docx','1b.docx','1c.docx'],  // 课堂汇报PPT文件名列表，例如: ['第1章-课堂汇报.pdf']
+        homework: ['1.pdf']     // 课后作业PPT文件名列表
     },
     {
         id: 'ch2',
